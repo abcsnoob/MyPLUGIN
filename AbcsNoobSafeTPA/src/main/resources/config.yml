@@ -1,0 +1,13 @@
+settings:
+  safe_check_radius: 3
+  invincible_seconds: 10
+  cancel_if_move: true
+  auto_rtp_if_trap_detected: true
+  rtp_attempts: 20
+  rtp_range: 5000
+  tpa_expire_seconds: 30
+  tpa_cooldown_seconds: 30
+  protect_after_tp_seconds: 10
+  language: vi-vn
+datafiles:
+  stats_file: stats.yml

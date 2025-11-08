@@ -1,0 +1,61 @@
+name: AbcsNoobSafeTPA
+main: com.abcsnoob.mc.safetpa.AbcsSafeTPA
+version: 1.0.0
+api-version: 1.18
+authors: [Abc's Noob Team]
+description: Plugin SafeTPA - chống trap, auto-RTP, cooldown, stats.
+
+commands:
+  tpa:
+    description: Gửi yêu cầu TPA
+    usage: /tpa <player>
+    permission: abcs.safetpa.tpa
+  tpaaccept:
+    description: Chấp nhận TPA
+    usage: /tpaaccept
+    permission: abcs.safetpa.accept
+  tpadeny:
+    description: Từ chối TPA
+    usage: /tpadeny
+    permission: abcs.safetpa.deny
+  tpacheck:
+    description: Kiểm tra khu vực TPA
+    usage: /tpacheck
+    permission: abcs.safetpa.check
+  tpateam:
+    description: Gửi TPA tới team
+    usage: /tpateam
+    permission: abcs.safetpa.team
+  tpacfg:
+    description: Bật/tắt SafeTPA
+    usage: /tpacfg enable|disable
+    permission: abcs.safetpa.config
+  abcstpasafeconfig:
+    description: Mở config admin
+    usage: /abcstpasafeconfig
+    permission: abcs.safetpa.admin
+  ailuanguoi:
+    description: Hiện top người bẫy (top trapper)
+    usage: /ailuanguoi
+    permission: abcs.safetpa.stats
+
+permissions:
+  abcs.safetpa.*:
+    description: Full quyền SafeTPA
+    default: op
+  abcs.safetpa.tpa:
+    default: true
+  abcs.safetpa.accept:
+    default: true
+  abcs.safetpa.deny:
+    default: true
+  abcs.safetpa.check:
+    default: true
+  abcs.safetpa.team:
+    default: true
+  abcs.safetpa.config:
+    default: op
+  abcs.safetpa.admin:
+    default: op
+  abcs.safetpa.stats:
+    default: true
